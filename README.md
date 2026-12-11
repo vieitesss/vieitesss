@@ -9,7 +9,7 @@
 </p>
 
 ---
-#### 📑 [**My blog**](https://sb.github.io)
+#### 📑 [**My blog**](https://sb.vieitesss.eu)
 #### 🟦 [**LinkedIn**](https://www.linkedin.com/in/daniel-vieites/)
 #### 📩 [**Mail**](mailto:dviteitest@gmail.com)
 ---
@@ -19,4 +19,5 @@
 - 📝 [**revisa.nvim**](https://github.com/vieitesss/revisa.nvim): Neovim plugin to leave comments on buffers and send them to your agents.
 - ⚖️ [**minifugit.nvim**](https://github.com/vieitesss/minifugit.nvim): Neovim plugin to review git diffs.
 - 🎣 [**miniharp.nvim**](https://github.com/vieitesss/miniharp.nvim): Neovim plugin, minimalist implementation based on [harpoon](https://github.com/ThePrimeagen/harpoon/tree/harpoon2).
+- 📷 [**slots**](https://github.com/vieitesss/slots): Screenshot app for MacOS.
 - 📑 [**dotfiles**](https://github.com/vieitesss/dotfiles): My dotfiles (Mac and Linux).
