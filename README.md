@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vieitesss&hide_title=true&rank_icon=percentile&hide_border=true" /><img alt="vieitesss's github stats" src="https://github-readme-stats.vercel.app/api?username=vieitesss&hide_title=true&rank_icon=percentile&hide_border=true" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vieitesss&theme=gruvbox&hide_title=true&rank_icon=percentile&hide_border=true" /><img alt="vieitesss's github stats" src="https://github-readme-stats.vercel.app/api?username=vieitesss&theme=gruvbox&hide_title=true&rank_icon=percentile&hide_border=true" /></picture>
 
 <picture>
   <img alt="Breakout Game" src="https://raw.githubusercontent.com/vieitesss/vieitesss/refs/heads/github-breakout/images/breakout-dark.svg" />
